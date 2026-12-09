@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shahryar's Creative Studio | Creative Ads & Digital Design</title>
+<meta name="description" content="AI-powered promotional videos, social media creatives and digital design by Shahryar's Creative Studio.">
+<style>
+:root{--bg:#090d10;--panel:#11191d;--muted:#9baeb2;--text:#f4f8f7;--teal:#42e3c1;--line:rgba(255,255,255,.11)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,13,16,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--teal)}.links{display:flex;gap:28px;color:#c4d0d1;font-size:14px}.links a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:6px;background:var(--teal);color:#06110f;font-weight:800;font-size:14px;transition:.2s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px #42e3c133}.btn.outline{background:transparent;color:var(--text);border:1px solid var(--line)}
+.hero{padding:104px 0 88px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;right:-160px;top:-170px;background:radial-gradient(circle,#1c665b66,transparent 68%);pointer-events:none}
+.kicker{color:var(--teal);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center;position:relative}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-.055em;margin:20px 0}.hero h1 em{font-style:normal;color:var(--teal)}.hero p{max-width:570px;color:var(--muted);font-size:17px;line-height:1.8}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.visual{min-height:420px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#1a2b2c,#0d1418 58%,#102c29);padding:22px;display:flex;align-items:end;position:relative;overflow:hidden}.visual:before{content:"";position:absolute;inset:14% 12% 25%;border:1px solid #5affd533;border-radius:50%;transform:rotate(-22deg);box-shadow:0 0 90px #42e3c122}.visual:after{content:"CREATIVE\\A THAT MOVES";white-space:pre;position:absolute;right:24px;top:36px;text-align:right;font-size:clamp(30px,4vw,50px);font-weight:900;line-height:.98;letter-spacing:-.05em;color:#ffffff12}.visual-card{position:relative;z-index:1;width:100%;padding:22px;border-radius:12px;background:#08110fe8;border:1px solid #42e3c144}.visual-card small{color:var(--teal);letter-spacing:.15em}.visual-card strong{display:block;font-size:28px;margin:10px 0}.visual-card p{font-size:13px;margin:0}
+section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:34px}.section-head h2{font-size:clamp(30px,4vw,48px);letter-spacing:-.04em;margin:10px 0 0}.section-head p{max-width:440px;color:var(--muted);line-height:1.7;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:26px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#121b1f,#0c1215);min-height:205px}.num{color:var(--teal);font-size:12px;letter-spacing:.15em}.card h3{font-size:21px;margin:28px 0 10px}.card p{color:var(--muted);line-height:1.7;font-size:14px;margin:0}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:16px}.work-card{min-height:250px;border-radius:12px;border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#193d39,#10191c 65%)}.work-card:nth-child(2){background:linear-gradient(135deg,#29333b,#11191d 65%)}.work-card:nth-child(3){background:linear-gradient(135deg,#253d47,#11191d 65%)}.work-card:nth-child(4){background:linear-gradient(135deg,#24453e,#11191d 65%)}.tag{font-size:11px;color:var(--teal);letter-spacing:.15em;text-transform:uppercase}.work-card h3{font-size:27px;margin:12px 0}.work-card p{color:#c0cece;max-width:390px;line-height:1.6;font-size:14px}.note{color:var(--muted);font-size:12px;margin-top:16px}
+.contact{background:linear-gradient(110deg,#10231f,#0b1114);border:1px solid #42e3c133;border-radius:16px;padding:clamp(28px,5vw,58px);display:flex;align-items:center;justify-content:space-between;gap:28px}.contact h2{font-size:clamp(30px,4vw,48px);margin:12px 0}.contact p{color:var(--muted);line-height:1.7;max-width:550px}
+footer{padding:30px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.float{position:fixed;right:22px;bottom:22px;z-index:8;background:#25d366;color:#06210f;padding:15px 18px;border-radius:50px;font-weight:800;box-shadow:0 8px 30px #0008}
+@media(max-width:800px){.links{display:none}.hero{padding:72px 0 60px}.hero-grid{grid-template-columns:1fr}.visual{min-height:320px}.grid{grid-template-columns:1fr}.work{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:14px}.contact{display:block}.contact .btn{margin-top:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#">SHAHRYAR'S <span>CREATIVE STUDIO</span></a>
+<div class="links"><a href="#services">Services</a><a href="#work">Our Work</a><a href="#contact">Contact</a></div>
+<a class="btn" href="https://wa.me/923714698233?text=Assalam-o-Alaikum%2C%20I%20want%20to%20discuss%20a%20project.">Let's Talk</a>
+</nav></div></header>
+<main>
+<div class="hero"><div class="wrap hero-grid">
+<div><div class="kicker">AI-powered creative solutions</div><h1>Make your brand<br><em>impossible to ignore.</em></h1>
+<p>We create promotional videos, social media designs and digital creatives that help businesses present their products with confidence.</p>
+<div class="actions"><a class="btn" href="#contact">Start a project ↗</a><a class="btn outline" href="#work">Explore services</a></div></div>
+<div class="visual"><div class="visual-card"><small>SHAHRYAR'S CREATIVE STUDIO / 01</small><strong>Ideas into impact.</strong><p>Promotional video • Social media design • Creative content</p></div></div>
+</div></div>
+<section id="services"><div class="wrap"><div class="section-head"><div><div class="kicker">What we do</div><h2>Creative services<br>built for business.</h2></div><p>Practical creative support for shops, brands and creators — from the first idea to a polished promotional asset.</p></div>
+<div class="grid">
+<div class="card"><div class="num">01 / VIDEO</div><h3>Promotional Videos</h3><p>Product-focused ads and short-form videos for social media campaigns.</p></div>
+<div class="card"><div class="num">02 / DESIGN</div><h3>Social Media Designs</h3><p>Promotional posters, sale creatives and new-collection announcements.</p></div>
+<div class="card"><div class="num">03 / CONTENT</div><h3>AI Creative Content</h3><p>AI-assisted visuals and creative concepts tailored to your business.</p></div>
+</div></div></section>
+<section id="work"><div class="wrap"><div class="section-head"><div><div class="kicker">Selected capabilities</div><h2>Work that tells<br>your story.</h2></div><p>Portfolio examples will be added here as projects are completed and approved. We don't display invented client results.</p></div>
+<div class="work">
+<div class="work-card"><div class="tag">01 / Retail advertising</div><div><h3>Product-led video ads</h3><p>Showcase products with clear visuals, focused messaging and platform-ready formats.</p></div></div>
+<div class="work-card"><div class="tag">02 / Brand promotion</div><div><h3>Social media campaigns</h3><p>Consistent creative assets for offers, launches and seasonal promotions.</p></div></div>
+<div class="work-card"><div class="tag">03 / Visual design</div><div><h3>Posters & creatives</h3><p>Attention-grabbing layouts designed to make key information easy to understand.</p></div></div>
+<div class="work-card"><div class="tag">04 / Short-form content</div><div><h3>Reels & shorts</h3><p>Concise, engaging edits designed for vertical social platforms.</p></div></div>
+</div><div class="note">Note: These are service showcases, not claims of completed client projects.</div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="kicker">Have a project in mind?</div><h2>Let's create something<br>worth noticing.</h2><p>Tell us what you want to promote. We'll discuss your requirements and suggest a suitable creative solution.</p></div><a class="btn" href="https://wa.me/923714698233?text=Assalam-o-Alaikum%2C%20I%20want%20to%20discuss%20a%20project.">Chat on WhatsApp ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div>© 2026 Shahryar's Creative Studio</div><div>Creative ads. Clear communication. Honest work.</div></div></footer>
+<a class="float" href="https://wa.me/923714698233?text=Assalam-o-Alaikum%2C%20I%20want%20to%20discuss%20a%20project.">WhatsApp ↗</a>
+</body></html>
